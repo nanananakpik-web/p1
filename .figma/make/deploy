@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+sh .figma/make/build-static
+build_dir=dist/figma-static
+[[ -f "$build_dir/index.html" ]] || {
+  echo "Expected index.html in $build_dir" >&2
+  exit 1
+}
+exec figma make deploy --build-dir "$build_dir"

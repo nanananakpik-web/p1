@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+# The imported pages load their browser dependencies directly.
+exit 0

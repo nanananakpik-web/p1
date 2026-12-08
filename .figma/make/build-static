@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+# Preserve both pages and their relative asset URLs without bundling.
+output=dist/figma-static
+rm -rf "$output"
+mkdir -p "$output"
+cp index.html graphic.html com.css graphic.css header.css index.css "$output/"
+cp -R img "$output/"

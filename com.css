@@ -1,0 +1,28 @@
+@import url('https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css');
+*{position:relative;padding:0;margin:0;}
+li{list-style:none;}
+a{text-decoration:none;color:inherit;display:table;}
+img{display:block;width: 100%;}
+body{font-family: 'SUIT Variable', sans-serif;}
+p{font-size:14px;opacity:0.6;line-height:1.5}
+h2{font-size:45px;opacity:0.8;font-weight:100;text-transform:uppercase}
+h2 b{font-weight:900}
+h6{font-size:13px;font-weight:500;opacity:0.4}
+h4{font-size:15px;opacity:0.8;font-weight:500}
+.btn, button{
+	background-color:white;
+	border:none;
+	font-weight:700;
+	padding:10px 20px;
+	border-radius:20px;
+	cursor:pointer;
+	mix-blend-mode:screen;
+	white-space:nowrap;
+	font-size:14px;display:inline-flex;
+}
+
+
+@media (max-width:1000px){
+	p{font-size:14px;opacity:0.6;line-height:1.5}
+	h2{font-size:30px;}
+}
